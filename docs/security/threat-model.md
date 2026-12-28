@@ -1,2 +1,4 @@
 # Threat model
+
+Accepted planning boundary ([ADR-007](../adr/ADR-007-bounded-preplanning-discovery.md)): discovery access is policy- and budget-bounded; reading internal content does not authorize external disclosure, including disclosure to a model provider. No repository-code execution, dependency installation or source mutation is authorized by discovery permission. Enforce the boundary outside model prompts; its concrete implementation remains unverified.
 Threats: prompt injection, memory poisoning, credential leakage, workspace escape, approval bypass, duplicate external effects, provider limit evasion. Controls: deny by default, OS/provider sandbox, scoped retrieval, secret redaction, exact approval binding, idempotency and human review. Concrete sandbox/backend unverified; block live execution until validated.

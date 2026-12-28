@@ -6,9 +6,15 @@ accepted:
   transport: REST + SSE
   repository: Modular monorepo src/orgos + web + departments
   autonomy: L1 default for five departments; configurable by department/project
+  l1_approval: Owner approves the plan and execution limits; in-scope tasks proceed subject to policy; sensitive actions require applicable separate approval; scope, budget or permission expansion requires renewed approval; see ADR-003
   retrieval: FTS5 first; semantic and graph expansion after MVP
   provider: Mock first; live subject to feasibility and authorization
+  initial_live_adapter_target: Codex CLI selected for first feasibility and contract design; authorization and isolation remain unresolved; see ADR-011
+  codex_cli_account_binding: Agent identities hold no credentials; each live Execution is pinned to one authorized account context; ADR-013 supersedes ADR-012's account-mapping interpretation
+  codex_cli_lanes: Operational MVP must verify eight distinct Codex agent/account lanes using eight owner-held personal ChatGPT accounts (six Free, two Plus) and Codex CLI sign-in running live concurrently, subject to provider authorization, isolation and capacity; quota exhaustion pauses the affected lane while independent lanes continue; see ADR-013
+  provider_neutral_scale: Eight Codex lanes are an initial MVP gate, not a maximum agent count; core domain and scheduler remain provider-neutral and expandable, with Claude and Gemini as later adapter candidates subject to separate verification; see ADR-014
   release: Alpha → Operational MVP → Beta → Advanced
+  mvp_live_adapter: Operational MVP requires a verified authorized and isolated Codex CLI adapter integrated into end-to-end execution with eight actual concurrent agent/account lanes; mock-only or fewer-than-eight-lane work is an internal milestone, not Operational MVP; see ADR-010 and ADR-013
   departments: Five manifests; Engineering and Research operational references
   identity: Persistent and ephemeral; department-bound and organization-wide
   workspace: Isolated default; shared supported
@@ -16,8 +22,15 @@ accepted:
     leadership models
   delegation: Lead default; specialist only with permission
   review: Adaptive by complexity and risk
+  preplanning_discovery: Policy-bounded reads and knowledge search before plan approval, with authorized budgeted provider calls, explicit network/egress permissions, and draft/audit persistence; no repository-code execution, dependency installation or source mutation; see ADR-007
+  workflow_failure: Continue independent valid branches within approved limits by default; block failed dependencies; stop potentially affected scope for permission, safety or uncertain-effect issues, or the whole run if scope is unknown; plans may select whole-workflow stop; see ADR-006
+  delivery_revision: Target affected work within the same Task and WorkflowRun; preserve deliveries and feedback, create new attempts and changed artifact versions, recheck affected downstream results, and resubmit for owner acceptance within approved limits; see ADR-005
+  l1_final_acceptance: Owner accepts final WorkflowRun or standalone Task delivery after required internal checks and reviews; pending acceptance is explicit and does not retain a worker solely for the wait; see ADR-004
   learning: Personal memory updates; propose skills
   workflow: Library plus dynamic planning; visual DAG and YAML target
+  plan_adaptation: Initial approval defines permitted adjustment categories; Lead proposals require deterministic validation, new plan versions and authorization evidence; preserve objective, outputs, acceptance, review and permission/budget limits; reconcile affected running work; see ADR-008
+  execution_model: Task and WorkflowRun are first-class entities with independent IDs, states and histories; TaskAttempt and Execution remain distinct; see ADR-001
+  standalone_tasks: Tasks may exist outside projects under organization and applicable department policies and may later be associated with a project; see ADR-002
   academy: Personal curriculum, lessons, exercises, assessment, progress
   research: Adaptive Quick, Deep, Academic
   memory: Hybrid metadata/files/index; adaptive types and lifecycle; tiered validation;
@@ -27,13 +40,14 @@ accepted:
     adaptive themes; advanced execution control
   development: Vertical slices, risk-based tests, spec-driven, progressive dogfooding,
     docs as code
-  projects: Single and multi-project
+  prebootstrap_contract_evidence: Use standalone contract harnesses, mock workflow fixtures and scoped isolated Linux feasibility evidence before bootstrap; distinguish contract evidence from later runtime verification; retain approval of all 17 MC groups before BOOT-001; see ADR-009
+  projects: Project structure is required for project work; standalone tasks remain supported; milestones are conditional on project size and planning needs
   tools: Extensible MCP/browser/database/API/plugins
   limits: No rotation or pooling; eight logical workers are not eight authorized sessions
 proposed:
   stack: Python 3.12+, FastAPI, Pydantic, SQLAlchemy, Alembic, SQLite WAL, Typer/Rich,
     Tailwind, uv/pnpm
-  provider_adapter: Codex App Server candidate, CLI candidate
+  provider_adapter: Codex App Server remains a later candidate; Codex CLI is the selected initial target under ADR-011
   ci: GitHub Actions if GitHub selected
   tui: Textual after MVP
   benchmark: 20 mock runs per reference workflow; targets subject to benchmark definition
@@ -43,7 +57,9 @@ proposed:
   security: Concrete sandbox and credential backend require POC
   license: Owner selection required
 unresolved:
-  provider_authorization: Multi-profile authorization and actual concurrency unverified
+  codex_cli_quota_failover: Owner requests transfer of work to another account when one account exhausts quota; live automatic transfer is blocked pending explicit provider authorization and reconciliation design; see ADR-013
+  codex_cli_account_authorization_and_capacity: Owner states all eight personal ChatGPT accounts belong to them (six Free, two Plus); provider authorization for coordinated use, login flow, credential isolation and actual concurrency require feasibility review
+  provider_authorization: Coordinated use of eight personal accounts and actual concurrency unverified
   source_reconciliation: Full original text of intermediate specifications unavailable
     in current context
   hardware: Reference hardware and throughput unknown

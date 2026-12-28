@@ -1,3 +1,5 @@
 # provider-interface
 Status: proposed / incomplete.
 See ARP-001; capability-aware resume and cancellation; signatures pending.
+
+Accepted constraints from ADR-012 and ADR-013: design eight distinct Codex agent/account lanes using eight personal ChatGPT accounts with Codex CLI sign-in; each live Codex CLI Execution binds to its lane's authorized account context before dispatch, and continuation/resume preserves that binding. The adapter exposes only a non-secret account-context identifier to scheduling and audit; credentials stay within the isolated provider boundary. Operational MVP requires verified actual overlapping live execution on all eight lanes. Quota exhaustion pauses the affected lane while independent lanes continue. The owner's requested quota-triggered transfer to another account is blocked pending provider authorization; no automatic account switching or quota pooling is approved. Account authorization, credential backend, interactive login flow, concurrency limits and exact interface semantics remain proposed contract work; this note does not approve MC-007.

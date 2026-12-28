@@ -1,0 +1,93 @@
+schema_version: 1
+task: CON-003A
+inventory_status: blocked_pending_authoritative_source_recovery
+authority_note: >-
+  The files under docs/specifications are reconstructed consolidation candidates.
+  They are not treated as the authoritative originals. No missing source text was
+  reconstructed or inferred for this inventory.
+sources:
+  - document_id: PRD-001
+    original_version: unknown
+    source_location: missing; no authoritative original path or URI provided
+    current_candidate_location: docs/specifications/PRD-001.md
+    provenance: docs/source-gaps.md says PRD/SAD are summarized from available conversation decisions, architecture summaries, and roadmap.
+    completeness: incomplete_or_unverified_summary
+    sha256: unavailable_for_original
+    candidate_sha256: bcc069505a73f06b17c6e5a6091ab967f4bcf2c20c1dd88a31363ed9251e57b1
+    authority_status: reconstructed_candidate_not_authoritative
+    recovery_status: missing_original
+  - document_id: SAD-001
+    original_version: unknown
+    source_location: missing; no authoritative original path or URI provided
+    current_candidate_location: docs/specifications/SAD-001.md
+    provenance: docs/source-gaps.md says PRD/SAD are summarized from available conversation decisions, architecture summaries, and roadmap.
+    completeness: incomplete_or_unverified_summary
+    sha256: unavailable_for_original
+    candidate_sha256: 2082348be7f76ef62233eec7d29d58d62ae3d022f362e53d94c64f46ed2487ee
+    authority_status: reconstructed_candidate_not_authoritative
+    recovery_status: missing_original
+  - document_id: DMD-001
+    original_version: unknown
+    source_location: missing; no authoritative original path or URI provided
+    current_candidate_location: docs/specifications/DMD-001.md
+    provenance: docs/source-gaps.md says the full verbatim DMD draft is unavailable; package is reconstructed from available conversation decisions, architecture summaries, and roadmap.
+    completeness: missing_original_candidate_summary_only
+    sha256: unavailable_for_original
+    candidate_sha256: e15338be9a1150a3fdbdf48b548a019963362c362972c838f4832a229dd2d1c5
+    authority_status: reconstructed_candidate_not_authoritative
+    recovery_status: missing_original
+  - document_id: ARP-001
+    original_version: unknown
+    source_location: missing; no authoritative original path or URI provided
+    current_candidate_location: docs/specifications/ARP-001.md
+    provenance: docs/source-gaps.md says the full verbatim ARP draft is unavailable; package is reconstructed from available conversation decisions, architecture summaries, and roadmap.
+    completeness: missing_original_candidate_summary_only
+    sha256: unavailable_for_original
+    candidate_sha256: ac7ecc49dd8b6e5101cb9be470bbfc6b3fb57f4ba7f57b93e03935f64cd3e97c
+    authority_status: reconstructed_candidate_not_authoritative
+    recovery_status: missing_original
+  - document_id: DAS-001
+    original_version: unknown
+    source_location: missing; no authoritative original path or URI provided
+    current_candidate_location: docs/specifications/DAS-001.md
+    provenance: docs/source-gaps.md says the full verbatim DAS draft is unavailable; package is reconstructed from available conversation decisions, architecture summaries, and roadmap.
+    completeness: missing_original_candidate_summary_only
+    sha256: unavailable_for_original
+    candidate_sha256: 02fb04270a452e48f6b8732da617b87f8311a9eea6c81a074b586052aec06b6b
+    authority_status: reconstructed_candidate_not_authoritative
+    recovery_status: missing_original
+  - document_id: MKA-001
+    original_version: unknown
+    source_location: missing; no authoritative original path or URI provided
+    current_candidate_location: docs/specifications/MKA-001.md
+    provenance: docs/source-gaps.md says the full verbatim MKA draft is unavailable; package is reconstructed from available conversation decisions, architecture summaries, and roadmap.
+    completeness: missing_original_candidate_summary_only
+    sha256: unavailable_for_original
+    candidate_sha256: d8ff24d0a78cc0be7fea7bc1b652c18d0c9b7dea6d24a4e356121855dc4d56ed
+    authority_status: reconstructed_candidate_not_authoritative
+    recovery_status: missing_original
+  - document_id: UXS-001
+    original_version: unknown
+    source_location: missing; no authoritative original path or URI provided
+    current_candidate_location: docs/specifications/UXS-001.md
+    provenance: docs/source-gaps.md says the full verbatim UXS draft is unavailable; package is reconstructed from available conversation decisions, architecture summaries, and roadmap.
+    completeness: missing_original_candidate_summary_only
+    sha256: unavailable_for_original
+    candidate_sha256: 6ba8d3fb065d2059291b2533dc11138cdaa97cfaa3ccf64f75948bfd808b176d
+    authority_status: reconstructed_candidate_not_authoritative
+    recovery_status: missing_original
+  - document_id: IMP-001
+    original_version: unknown
+    source_location: missing; no authoritative original path or URI provided
+    current_candidate_location: docs/specifications/IMP-001.md
+    provenance: docs/source-gaps.md says the package is reconstructed from available conversation decisions, architecture summaries, and the full roadmap; it does not identify an authoritative original IMP source or version.
+    completeness: source_and_version_unverified_candidate
+    sha256: unavailable_for_original
+    candidate_sha256: 24563e5911ff09269bfb2cb7b965cb39987531680e3c953a1f9b57ff59afed47
+    authority_status: reconstructed_candidate_not_authoritative
+    recovery_status: missing_original
+summary:
+  authoritative_originals_recovered: 0
+  authoritative_originals_missing: 8
+  candidate_checksums_are_not_original_checksums: true
+  source_reconciliation_complete: false
