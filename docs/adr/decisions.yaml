@@ -12,6 +12,7 @@ accepted:
   initial_live_adapter_target: Codex CLI selected for first feasibility and contract design; authorization and isolation remain unresolved; see ADR-011
   codex_cli_account_binding: Agent identities hold no credentials; each live Execution is pinned to one authorized account context; ADR-013 supersedes ADR-012's account-mapping interpretation
   codex_cli_lanes: Operational MVP must verify eight distinct Codex agent/account lanes using eight owner-held personal ChatGPT accounts (six Free, two Plus) and Codex CLI sign-in running live concurrently, subject to provider authorization, isolation and capacity; quota exhaustion pauses the affected lane while independent lanes continue; see ADR-013
+  codex_cli_quota_exhaustion: Pause the affected lane and preserve its work when quota is exhausted; no automatic transfer to another account; owner withdrew the earlier failover request; see ADR-013
   provider_neutral_scale: Eight Codex lanes are an initial MVP gate, not a maximum agent count; core domain and scheduler remain provider-neutral and expandable, with Claude and Gemini as later adapter candidates subject to separate verification; see ADR-014
   release: Alpha → Operational MVP → Beta → Advanced
   mvp_live_adapter: Operational MVP requires a verified authorized and isolated Codex CLI adapter integrated into end-to-end execution with eight actual concurrent agent/account lanes; mock-only or fewer-than-eight-lane work is an internal milestone, not Operational MVP; see ADR-010 and ADR-013
@@ -41,6 +42,7 @@ accepted:
   development: Vertical slices, risk-based tests, spec-driven, progressive dogfooding,
     docs as code
   prebootstrap_contract_evidence: Use standalone contract harnesses, mock workflow fixtures and scoped isolated Linux feasibility evidence before bootstrap; distinguish contract evidence from later runtime verification; retain approval of all 17 MC groups before BOOT-001; see ADR-009
+  source_baseline: Use the owner-authorized Reconstructed Baseline instead of requiring verbatim recovery of eight unavailable original specifications; record provenance and limitations, preserve historical audit evidence, and retain all 17 MC approvals before BOOT-001; see ADR-015
   projects: Project structure is required for project work; standalone tasks remain supported; milestones are conditional on project size and planning needs
   tools: Extensible MCP/browser/database/API/plugins
   limits: No rotation or pooling; eight logical workers are not eight authorized sessions
@@ -57,9 +59,7 @@ proposed:
   security: Concrete sandbox and credential backend require POC
   license: Owner selection required
 unresolved:
-  codex_cli_quota_failover: Owner requests transfer of work to another account when one account exhausts quota; live automatic transfer is blocked pending explicit provider authorization and reconciliation design; see ADR-013
   codex_cli_account_authorization_and_capacity: Owner states all eight personal ChatGPT accounts belong to them (six Free, two Plus); provider authorization for coordinated use, login flow, credential isolation and actual concurrency require feasibility review
   provider_authorization: Coordinated use of eight personal accounts and actual concurrency unverified
-  source_reconciliation: Full original text of intermediate specifications unavailable
-    in current context
+  source_reconciliation: MC-001 Reconstructed Baseline mapping and owner acceptance remain incomplete; verbatim originals are not a prerequisite under ADR-015
   hardware: Reference hardware and throughput unknown

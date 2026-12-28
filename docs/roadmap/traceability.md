@@ -2,7 +2,9 @@
 
 ## Approved decision links
 
-ADR-013 supersedes ADR-012's account-mapping interpretation with eight distinct Codex agent/personal-ChatGPT-account lanes using Codex CLI sign-in. Actual eight-lane concurrent live execution is mandatory for Operational MVP, subject to verified authorization, isolation and capacity. ADR-012's credential separation and execution pinning still apply. MC-005, MC-007, MC-013 and MC-017 must preserve the distinction between agent identity, account context, session, lease and observed live capacity. Quota-triggered cross-account work transfer is requested but blocked pending provider authorization; account authorization, isolation and capacity remain unverified.
+ADR-015 replaces mandatory verbatim source recovery with an owner-reviewed Reconstructed Baseline for MC-001. Historical audit reports remain unchanged. The baseline mapping and all 17 MC approvals are still outstanding before BOOT-001.
+
+ADR-014 keeps agent count and provider implementations extensible after MVP; Claude and Gemini are future adapter candidates, not MVP requirements. ADR-013 supersedes ADR-012's account-mapping interpretation with eight distinct Codex agent/personal-ChatGPT-account lanes using Codex CLI sign-in (six Free, two Plus). Actual eight-lane concurrent live execution is mandatory for Operational MVP, subject to verified authorization, isolation and capacity. ADR-012's credential separation and execution pinning still apply. MC-005, MC-007, MC-013 and MC-017 must preserve the distinction between agent identity, account context, session, lease and observed live capacity. Quota-triggered cross-account work transfer was withdrawn and is out of scope; account authorization, isolation and capacity remain unverified.
 
 ADR-011 selects Codex CLI for the initial live-adapter feasibility work. It does not mark live integration implemented or verified.
 
@@ -12,8 +14,10 @@ ADR-009 approves the independent evidence method for MC-001 through MC-017. It d
 
 | Existing requirement | Decision | Contract dependencies | Implementation / verification |
 |---|---|---|---|
+| Source authority and known requirement inventory | ADR-015: Reconstructed Baseline with provenance, uncertainty and owner review; original eight verbatim drafts are not required | MC-001, MC-015 | Not accepted / not verified |
+| RES-003, RES-004, RES-006 | ADR-014: provider-neutral core, capability-aware adapters and agent capacity beyond the initial eight; Claude/Gemini are later candidates | MC-005, MC-007, MC-010, MC-013, MC-017 | Not implemented / not verified |
 | RES-006, RES-007 | ADR-010 and ADR-013: eight concurrent, authorized live Codex lanes with overlapping actual provider activity are mandatory for Operational MVP | MC-005, MC-007, MC-013, MC-014, MC-017 | Not implemented / not verified |
-| RES-004, RES-005, RES-008, RES-009 | ADR-012 and ADR-013: eight distinct agent/account lanes, credential-free agent identities and execution-level account pinning; requested quota failover blocked pending authorization | MC-005, MC-007, MC-013, MC-017 | Not implemented / not verified |
+| RES-004, RES-005, RES-008, RES-009 | ADR-012 and ADR-013: eight distinct agent/account lanes, credential-free agent identities and execution-level account pinning; quota exhaustion pauses only the affected lane with no cross-account failover | MC-005, MC-007, MC-013, MC-017 | Not implemented / not verified |
 | TEAM-004, TEAM-006, TSK-012 | ADR-008: authorized bounded plan/team adaptation, deterministic validation and preserved plan versions | MC-002, MC-003, MC-004, MC-005, MC-008, MC-011 | Not implemented / not verified |
 | ORG-004, TLS-002, RES-003, MEM-004 | ADR-007: bounded preplanning discovery, authorized provider use and separate egress permission | MC-004, MC-005, MC-007, MC-012, MC-013, MC-016 | Not implemented / not verified |
 | TSK-002, TSK-007, TSK-008 | ADR-006: independent branch continuation, failed-dependency blocking and scoped safe stopping | MC-002, MC-003, MC-004, MC-005, MC-007, MC-008, MC-014, MC-016 | Not implemented / not verified |
