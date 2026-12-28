@@ -43,15 +43,15 @@ accepted:
     docs as code
   prebootstrap_contract_evidence: Use standalone contract harnesses, mock workflow fixtures and scoped isolated Linux feasibility evidence before bootstrap; distinguish contract evidence from later runtime verification; retain approval of all 17 MC groups before BOOT-001; see ADR-009
   source_baseline: Use the owner-authorized Reconstructed Baseline instead of requiring verbatim recovery of eight unavailable original specifications; record provenance and limitations, preserve historical audit evidence, and retain all 17 MC approvals before BOOT-001; see ADR-015
+  technology_baseline: Linux modular monolith/monorepo; Python 3.12+, FastAPI, Pydantic v2, SQLAlchemy 2, Alembic, SQLite WAL/FTS5, React, Vite, REST/SSE, transactional outbox, Typer, Rich, Textual, systemd user service, XDG and mock-first runtime; see ADR-016
   projects: Project structure is required for project work; standalone tasks remain supported; milestones are conditional on project size and planning needs
   tools: Extensible MCP/browser/database/API/plugins
   limits: No rotation or pooling; eight logical workers are not eight authorized sessions
 proposed:
-  stack: Python 3.12+, FastAPI, Pydantic, SQLAlchemy, Alembic, SQLite WAL, Typer/Rich,
-    Tailwind, uv/pnpm
+  stack_additions: Tailwind and uv/pnpm remain proposed; exact dependency versions beyond the accepted major baselines require implementation review
   provider_adapter: Codex App Server remains a later candidate; Codex CLI is the selected initial target under ADR-011
   ci: GitHub Actions if GitHub selected
-  tui: Textual after MVP
+  tui_timing: Textual is accepted technology; delivery after MVP remains proposed
   benchmark: 20 mock runs per reference workflow; targets subject to benchmark definition
   release_versions: 0.1 alpha, 0.2 MVP, 0.3 beta
   physical_schema: Exact columns, indexes, enums and migration strategy require review

@@ -1,0 +1,676 @@
+schema_version: 1
+status: draft_for_owner_review
+source_note: Handoff section references support concepts, not verbatim original requirements or complete behavior.
+  ADR references indicate later owner decisions. Candidate disposition is not MC-001 approval.
+requirements:
+- id: ORG-001
+  requirement: CRUD departments
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §6 Organization Structure; §8 Dynamic Organization
+    Model; §13 Governance and Security'
+  disposition: review_scope
+- id: ORG-002
+  requirement: YAML import
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §6 Organization Structure; §8 Dynamic Organization
+    Model; §13 Governance and Security'
+  disposition: review_scope
+- id: ORG-003
+  requirement: lead
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §6 Organization Structure; §8 Dynamic Organization
+    Model; §13 Governance and Security'
+  disposition: retain_candidate
+- id: ORG-004
+  requirement: autonomy
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §6 Organization Structure; §8 Dynamic Organization
+    Model; §13 Governance and Security'
+  - docs/adr/ADR-003-l1-plan-approval.md
+  - docs/adr/ADR-007-bounded-preplanning-discovery.md
+  disposition: retain_candidate
+- id: ORG-005
+  requirement: concurrent departments
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §6 Organization Structure; §8 Dynamic Organization
+    Model; §13 Governance and Security'
+  disposition: review_scope
+- id: ORG-006
+  requirement: versioning
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §6 Organization Structure; §8 Dynamic Organization
+    Model; §13 Governance and Security'
+  disposition: review_scope
+- id: ORG-007
+  requirement: Web creation
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §6 Organization Structure; §8 Dynamic Organization
+    Model; §13 Governance and Security'
+  disposition: review_scope
+- id: ORG-008
+  requirement: marketplace
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: no_identified_source
+  source_refs: []
+  disposition: park_outside_canonical_baseline_proposed
+- id: AGT-001
+  requirement: role creation
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §8 Dynamic Organization Model; §11 Runtime Architecture;
+    §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: AGT-002
+  requirement: persistent identity
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §8 Dynamic Organization Model; §11 Runtime Architecture;
+    §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: AGT-003
+  requirement: ephemeral instance
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §8 Dynamic Organization Model; §11 Runtime Architecture;
+    §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: AGT-004
+  requirement: role changes
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §8 Dynamic Organization Model; §11 Runtime Architecture;
+    §14 Memory and Knowledge Architecture'
+  disposition: review_scope
+- id: AGT-005
+  requirement: personality
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: no_identified_source
+  source_refs: []
+  disposition: park_outside_canonical_baseline_proposed
+- id: AGT-006
+  requirement: history
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §8 Dynamic Organization Model; §11 Runtime Architecture;
+    §14 Memory and Knowledge Architecture'
+  disposition: review_scope
+- id: AGT-007
+  requirement: performance
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §8 Dynamic Organization Model; §11 Runtime Architecture;
+    §14 Memory and Knowledge Architecture'
+  disposition: review_scope
+- id: AGT-008
+  requirement: pause/resume/terminate
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §8 Dynamic Organization Model; §11 Runtime Architecture;
+    §14 Memory and Knowledge Architecture'
+  disposition: review_scope
+- id: AGT-009
+  requirement: lead new role
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §8 Dynamic Organization Model; §11 Runtime Architecture;
+    §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: AGT-010
+  requirement: skill improvement
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §8 Dynamic Organization Model; §11 Runtime Architecture;
+    §14 Memory and Knowledge Architecture'
+  disposition: review_scope
+- id: TEAM-001
+  requirement: skills
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §8 Dynamic Organization Model;
+    §9 Organizational Work Model'
+  disposition: retain_candidate
+- id: TEAM-002
+  requirement: role/count
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §8 Dynamic Organization Model;
+    §9 Organizational Work Model'
+  disposition: review_scope
+- id: TEAM-003
+  requirement: DAG
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §8 Dynamic Organization Model;
+    §9 Organizational Work Model'
+  disposition: retain_candidate
+- id: TEAM-004
+  requirement: validation
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §8 Dynamic Organization Model;
+    §9 Organizational Work Model'
+  - docs/adr/ADR-008-bounded-plan-adaptation.md
+  disposition: retain_candidate
+- id: TEAM-005
+  requirement: form/dissolve
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §8 Dynamic Organization Model;
+    §9 Organizational Work Model'
+  disposition: retain_candidate
+- id: TEAM-006
+  requirement: dynamic changes
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §8 Dynamic Organization Model;
+    §9 Organizational Work Model'
+  - docs/adr/ADR-008-bounded-plan-adaptation.md
+  disposition: review_scope
+- id: TEAM-007
+  requirement: evaluation
+  target_spec: docs/specifications/DAS-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §8 Dynamic Organization Model;
+    §9 Organizational Work Model'
+  disposition: review_scope
+- id: PRJ-001
+  requirement: project
+  target_spec: docs/specifications/PRD-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model'
+  disposition: retain_candidate
+- id: PRJ-002
+  requirement: standalone task
+  target_spec: docs/specifications/PRD-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model'
+  - docs/adr/ADR-001-task-and-workflow-run.md
+  - docs/adr/ADR-002-standalone-task-project-scope.md
+  disposition: retain_candidate
+- id: PRJ-003
+  requirement: concurrent projects
+  target_spec: docs/specifications/PRD-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model'
+  disposition: retain_candidate
+- id: PRJ-004
+  requirement: milestones
+  target_spec: docs/specifications/PRD-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model'
+  - docs/adr/ADR-002-standalone-task-project-scope.md
+  disposition: retain_candidate
+- id: PRJ-005
+  requirement: missions
+  target_spec: docs/specifications/PRD-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model'
+  disposition: retain_candidate
+- id: PRJ-006
+  requirement: dependencies
+  target_spec: docs/specifications/PRD-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model'
+  disposition: retain_candidate
+- id: PRJ-007
+  requirement: templates
+  target_spec: docs/specifications/PRD-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model'
+  disposition: review_scope
+- id: PRJ-008
+  requirement: portfolio
+  target_spec: docs/specifications/PRD-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model'
+  disposition: review_scope
+- id: TSK-001
+  requirement: queue
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model;
+    §11 Runtime Architecture'
+  disposition: retain_candidate
+- id: TSK-002
+  requirement: DAG
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model;
+    §11 Runtime Architecture'
+  - docs/adr/ADR-001-task-and-workflow-run.md
+  - docs/adr/ADR-006-workflow-branch-failure.md
+  disposition: retain_candidate
+- id: TSK-003
+  requirement: sequential
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model;
+    §11 Runtime Architecture'
+  disposition: retain_candidate
+- id: TSK-004
+  requirement: parallel
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model;
+    §11 Runtime Architecture'
+  disposition: retain_candidate
+- id: TSK-005
+  requirement: priority
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model;
+    §11 Runtime Architecture'
+  disposition: review_scope
+- id: TSK-006
+  requirement: checkpoint/recovery
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model;
+    §11 Runtime Architecture'
+  disposition: retain_candidate
+- id: TSK-007
+  requirement: bounded retry
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model;
+    §11 Runtime Architecture'
+  - docs/adr/ADR-001-task-and-workflow-run.md
+  - docs/adr/ADR-003-l1-plan-approval.md
+  disposition: retain_candidate
+- id: TSK-008
+  requirement: timeout/cancel
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model;
+    §11 Runtime Architecture'
+  disposition: retain_candidate
+- id: TSK-009
+  requirement: review/acceptance
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model;
+    §11 Runtime Architecture'
+  - docs/adr/ADR-004-l1-final-delivery-acceptance.md
+  - docs/adr/ADR-005-targeted-delivery-revision.md
+  disposition: retain_candidate
+- id: TSK-010
+  requirement: schedule
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model;
+    §11 Runtime Architecture'
+  disposition: retain_candidate
+- id: TSK-011
+  requirement: branching
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model;
+    §11 Runtime Architecture'
+  - docs/adr/ADR-006-workflow-branch-failure.md
+  disposition: review_scope
+- id: TSK-012
+  requirement: dynamic workflow
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §9 Organizational Work Model;
+    §11 Runtime Architecture'
+  - docs/adr/ADR-008-bounded-plan-adaptation.md
+  disposition: retain_candidate
+- id: RES-001
+  requirement: registry
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §15 User Experience'
+  disposition: review_scope
+- id: RES-002
+  requirement: capability scheduling
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §15 User Experience'
+  disposition: retain_candidate
+- id: RES-003
+  requirement: provider abstraction
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §15 User Experience'
+  - docs/adr/ADR-011-codex-cli-live-adapter-target.md
+  - docs/adr/ADR-014-provider-neutral-agent-scale.md
+  disposition: retain_candidate
+- id: RES-004
+  requirement: profile abstraction
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §15 User Experience'
+  - docs/adr/ADR-012-execution-account-binding.md
+  - docs/adr/ADR-013-eight-codex-account-lanes.md
+  disposition: retain_candidate
+- id: RES-005
+  requirement: credential isolation
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §15 User Experience'
+  - docs/adr/ADR-012-execution-account-binding.md
+  - docs/adr/ADR-013-eight-codex-account-lanes.md
+  disposition: retain_candidate
+- id: RES-006
+  requirement: concurrency
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §15 User Experience'
+  - docs/adr/ADR-010-live-adapter-mvp-gate.md
+  - docs/adr/ADR-013-eight-codex-account-lanes.md
+  disposition: retain_candidate
+- id: RES-007
+  requirement: usage monitoring
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §15 User Experience'
+  disposition: retain_candidate
+- id: RES-008
+  requirement: block provider limit
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §15 User Experience'
+  - docs/adr/ADR-013-eight-codex-account-lanes.md
+  disposition: retain_candidate
+- id: RES-009
+  requirement: no rotation
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §15 User Experience'
+  - docs/adr/ADR-013-eight-codex-account-lanes.md
+  disposition: retain_candidate
+- id: RES-010
+  requirement: cost
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §15 User Experience'
+  disposition: review_scope
+- id: RES-011
+  requirement: local model
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §15 User Experience'
+  disposition: retain_candidate
+- id: COM-001
+  requirement: structured messages
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §8 Dynamic Organization Model;
+    §11 Runtime Architecture'
+  disposition: retain_candidate
+- id: COM-002
+  requirement: persistent history
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §8 Dynamic Organization Model;
+    §11 Runtime Architecture'
+  disposition: review_scope
+- id: COM-003
+  requirement: delegation
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §8 Dynamic Organization Model;
+    §11 Runtime Architecture'
+  disposition: retain_candidate
+- id: COM-004
+  requirement: reporting
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §8 Dynamic Organization Model;
+    §11 Runtime Architecture'
+  disposition: review_scope
+- id: COM-005
+  requirement: cross-department request
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §5 Core Product Vision; §8 Dynamic Organization Model;
+    §11 Runtime Architecture'
+  disposition: review_scope
+- id: COM-006
+  requirement: broadcast
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: no_identified_source
+  source_refs: []
+  disposition: park_outside_canonical_baseline_proposed
+- id: COM-007
+  requirement: discussions
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: no_identified_source
+  source_refs: []
+  disposition: park_outside_canonical_baseline_proposed
+- id: MEM-001
+  requirement: storage
+  target_spec: docs/specifications/MKA-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: MEM-002
+  requirement: scoped memory
+  target_spec: docs/specifications/MKA-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: MEM-003
+  requirement: persistent agent memory
+  target_spec: docs/specifications/MKA-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: MEM-004
+  requirement: retrieval
+  target_spec: docs/specifications/MKA-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: MEM-005
+  requirement: FTS
+  target_spec: docs/specifications/MKA-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: MEM-006
+  requirement: decision log
+  target_spec: docs/specifications/MKA-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: MEM-007
+  requirement: versioning
+  target_spec: docs/specifications/MKA-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: MEM-008
+  requirement: semantic search
+  target_spec: docs/specifications/MKA-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: MEM-009
+  requirement: consolidation
+  target_spec: docs/specifications/MKA-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: MEM-010
+  requirement: graph
+  target_spec: docs/specifications/MKA-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: MEM-011
+  requirement: stale/conflicting detection
+  target_spec: docs/specifications/MKA-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: TLS-001
+  requirement: registry
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §14 Memory and Knowledge Architecture'
+  disposition: review_scope
+- id: TLS-002
+  requirement: permissions
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: concept_in_handoff
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §14 Memory and Knowledge Architecture'
+  disposition: retain_candidate
+- id: TLS-003
+  requirement: filesystem
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §14 Memory and Knowledge Architecture'
+  disposition: review_scope
+- id: TLS-004
+  requirement: terminal
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §14 Memory and Knowledge Architecture'
+  disposition: review_scope
+- id: TLS-005
+  requirement: skill registry
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: inferred_or_partial
+  source_refs:
+  - 'docs/reconciliation/sources/owner-handoff-2026-12-28.md: §10 Resource and Provider Model; §13 Governance and
+    Security; §14 Memory and Knowledge Architecture'
+  disposition: review_scope
+- id: TLS-006
+  requirement: MCP
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: accepted_decision_concept
+  source_refs:
+  - 'docs/adr/decisions.yaml: accepted.tools'
+  disposition: retain_candidate
+- id: TLS-007
+  requirement: browser
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: accepted_decision_concept
+  source_refs:
+  - 'docs/adr/decisions.yaml: accepted.tools'
+  disposition: retain_candidate
+- id: TLS-008
+  requirement: DB
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: accepted_decision_concept
+  source_refs:
+  - 'docs/adr/decisions.yaml: accepted.tools'
+  disposition: retain_candidate
+- id: TLS-009
+  requirement: API
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: accepted_decision_concept
+  source_refs:
+  - 'docs/adr/decisions.yaml: accepted.tools'
+  disposition: retain_candidate
+- id: TLS-010
+  requirement: plugin lifecycle
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: accepted_decision_concept
+  source_refs:
+  - 'docs/adr/decisions.yaml: accepted.tools'
+  disposition: retain_candidate
+- id: TLS-011
+  requirement: SDK
+  target_spec: docs/specifications/ARP-001.md
+  source_strength: no_identified_source
+  source_refs: []
+  disposition: park_outside_canonical_baseline_proposed

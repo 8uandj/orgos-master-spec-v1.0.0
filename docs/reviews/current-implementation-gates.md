@@ -1,7 +1,7 @@
 # Current Implementation Gates
 
 **Recorded:** 2026-12-28  
-**Scope:** Current decision status after ADR-001 through ADR-015; earlier audit reports remain historical evidence.
+**Scope:** Current decision status after ADR-001 through ADR-016; earlier audit reports remain historical evidence.
 
 ## What can start now
 
@@ -10,7 +10,7 @@ No further product preference is required to begin the pre-bootstrap specificati
 ## Gates before application bootstrap
 
 1. Complete MC-001 through MC-017 with the evidence and explicit owner approval required by each group. The current contract notes and proposed evidence map do not count as approvals.
-2. Produce an owner-reviewed Reconstructed Baseline: source and decision references, requirement disposition, limitations, assumptions and unresolved items. Preserve the prior audit reports without treating their full-source-recovery language as the current gate.
+2. Review and complete the [MC-001 Reconstructed Baseline draft](../reconciliation/MC-001-baseline-review-draft.md): source and decision references, requirement disposition, limitations, assumptions and unresolved items. Preserve the prior audit reports without treating their full-source-recovery language as the current gate.
 3. Resolve or explicitly disposition critical specification conflicts and produce task-specific acceptance and requirement-to-task-to-verification links. Repair the BOOT-001 dependency and acceptance contract before unblocking it.
 4. Keep mock-first and isolated Linux feasibility evidence separate from application-runtime verification. Do not start live provider execution solely on account ownership or product intent.
 
