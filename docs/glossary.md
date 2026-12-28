@@ -1,0 +1,2 @@
+# Glossary
+Identity: logical agent; role: responsibilities; instance: runtime incarnation; worker: logical capacity; provider: execution system; profile: auth/config reference; lease: time-bound capacity reservation; attempt: task try; execution: runtime record; checkpoint: recovery state; artifact: versioned deliverable; memory: continuity information; knowledge: provenance-bearing validated information; workflow: versioned definition; run: execution of workflow; approval: scoped authorization.

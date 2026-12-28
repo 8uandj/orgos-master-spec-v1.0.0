@@ -1,0 +1,12 @@
+id: engineering
+version: 1.0.0
+status: proposed_template
+autonomy: L1
+structure: flat
+roles:
+- Engineering Lead
+- Architect
+- Developer
+- QA Reviewer
+dynamic_roles: true
+reference_workflow: true

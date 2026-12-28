@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "agent-manifest",
+  "$comment": "Proposed minimal shape only; not an accepted runtime contract",
+  "type": "object",
+  "properties": {
+    "task_id": {
+      "type": "string"
+    },
+    "role_version": {
+      "type": "string"
+    },
+    "policy": {
+      "type": "object"
+    },
+    "workspace": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "task_id",
+    "role_version",
+    "policy",
+    "workspace"
+  ]
+}

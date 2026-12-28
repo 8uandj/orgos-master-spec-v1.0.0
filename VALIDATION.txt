@@ -1,0 +1,3 @@
+PASS: 8 specifications, 5 manifests, JSON schema structure. Not semantic or runtime validation.
+PASS: all YAML files parse.
+No runtime, provider, security or integration tests executed.

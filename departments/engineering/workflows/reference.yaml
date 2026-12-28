@@ -1,0 +1,20 @@
+id: engineering-reference
+status: proposed
+nodes:
+- id: plan
+  depends_on: []
+- id: approval
+  depends_on:
+  - plan
+- id: architecture
+  depends_on:
+  - approval
+- id: implementation
+  depends_on:
+  - architecture
+- id: test
+  depends_on:
+  - implementation
+- id: review
+  depends_on:
+  - test

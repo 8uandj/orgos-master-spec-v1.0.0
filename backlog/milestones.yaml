@@ -1,0 +1,44 @@
+- id: PH-00
+  title: Consolidation and feasibility
+  depends_on: []
+  status: proposed
+- id: PH-01
+  title: Core vertical slice
+  depends_on:
+  - PH-00
+  status: blocked
+- id: PH-02
+  title: Multi-agent runtime
+  depends_on:
+  - PH-01
+  status: blocked
+- id: PH-03
+  title: Governance and recovery
+  depends_on:
+  - PH-02
+  status: blocked
+- id: PH-04
+  title: Memory and knowledge
+  depends_on:
+  - PH-03
+  status: blocked
+- id: PH-05
+  title: Operational experience
+  depends_on:
+  - PH-04
+  status: blocked
+- id: PH-06
+  title: MVP validation
+  depends_on:
+  - PH-05
+  status: blocked
+- id: PH-07
+  title: Dogfooding
+  depends_on:
+  - PH-06
+  status: blocked
+- id: PH-08
+  title: Advanced capabilities
+  depends_on:
+  - PH-07
+  status: blocked

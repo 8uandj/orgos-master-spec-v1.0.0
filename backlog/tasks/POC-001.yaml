@@ -1,0 +1,14 @@
+id: POC-001
+title: Mock and Linux/provider feasibility
+status: blocked
+dependencies:
+- BOOT-001
+allowed_paths:
+- tests/
+- docs/testing/
+objective: Mock and Linux/provider feasibility
+acceptance_criteria:
+- Owner-approved relevant contracts
+- Actual verification evidence recorded
+- No unresolved critical conflict
+human_approval: true

@@ -1,0 +1,14 @@
+id: CON-001
+title: Recover originals and reconcile all eight specifications
+status: proposed
+dependencies: []
+allowed_paths:
+- docs/
+- contracts/
+- backlog/
+objective: Recover originals and reconcile all eight specifications
+acceptance_criteria:
+- Owner-approved relevant contracts
+- Actual verification evidence recorded
+- No unresolved critical conflict
+human_approval: true

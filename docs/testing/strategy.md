@@ -1,0 +1,2 @@
+# Quality gates
+Unit/property tests for invariants; contract, integration, security, recovery and E2E tests. Failure injection: duplicate events, stale approvals, provider limits, worker/daemon crash, artifact failure, unknown side effects, unauthorized access. Default CI mock only; live tests separate and authorized. Benchmark targets proposed; record actual results. No tests executed against runtime yet.

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "department-manifest",
+  "$comment": "Proposed minimal shape only; not an accepted runtime contract",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "autonomy": {
+      "type": "string"
+    },
+    "roles": {
+      "type": "array",
+      "items": {}
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "autonomy",
+    "roles"
+  ]
+}

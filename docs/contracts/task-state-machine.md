@@ -1,0 +1,3 @@
+# task-state-machine
+Status: proposed / incomplete.
+Candidate states CREATED, QUEUED, ASSIGNED, RUNNING, REVIEWING, COMPLETED, ARCHIVED; WAITING_DEPENDENCY, WAITING_RESOURCE, WAITING_APPROVAL, PAUSED, BLOCKED, FAILED, CANCELLED. Transition matrix unresolved.

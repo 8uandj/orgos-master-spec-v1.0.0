@@ -1,0 +1,16 @@
+id: BOOT-001
+title: Bootstrap repository
+status: blocked
+dependencies:
+- CON-001
+allowed_paths:
+- src/
+- web/
+- tests/
+- scripts/
+objective: Bootstrap repository
+acceptance_criteria:
+- Owner-approved relevant contracts
+- Actual verification evidence recorded
+- No unresolved critical conflict
+human_approval: true

@@ -1,0 +1,13 @@
+id: research
+version: 1.0.0
+status: proposed_template
+autonomy: L1
+structure: flat
+roles:
+- Research Lead
+- Technology Researcher
+- Academic Researcher
+- Critical Reviewer
+- Academy Tutor
+dynamic_roles: true
+reference_workflow: true

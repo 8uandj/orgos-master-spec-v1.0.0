@@ -1,0 +1,15 @@
+id: CORE-001
+title: First mock vertical slice
+status: blocked
+dependencies:
+- BOOT-001
+allowed_paths:
+- src/
+- tests/
+- web/
+objective: First mock vertical slice
+acceptance_criteria:
+- Owner-approved relevant contracts
+- Actual verification evidence recorded
+- No unresolved critical conflict
+human_approval: true

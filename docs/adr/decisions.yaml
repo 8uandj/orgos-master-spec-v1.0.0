@@ -1,0 +1,49 @@
+accepted:
+  Linux: Native Linux
+  deployment: Hybrid daemon/on-demand runtime
+  interfaces: CLI and Web; commands, TUI and scripting target
+  frontend: React + Vite
+  transport: REST + SSE
+  repository: Modular monorepo src/orgos + web + departments
+  autonomy: L1 default for five departments; configurable by department/project
+  retrieval: FTS5 first; semantic and graph expansion after MVP
+  provider: Mock first; live subject to feasibility and authorization
+  release: Alpha → Operational MVP → Beta → Advanced
+  departments: Five manifests; Engineering and Research operational references
+  identity: Persistent and ephemeral; department-bound and organization-wide
+  workspace: Isolated default; shared supported
+  organization: Hybrid hierarchy, flat default; persistent and acting leads; both
+    leadership models
+  delegation: Lead default; specialist only with permission
+  review: Adaptive by complexity and risk
+  learning: Personal memory updates; propose skills
+  workflow: Library plus dynamic planning; visual DAG and YAML target
+  academy: Personal curriculum, lessons, exercises, assessment, progress
+  research: Adaptive Quick, Deep, Academic
+  memory: Hybrid metadata/files/index; adaptive types and lifecycle; tiered validation;
+    scoped organization/department/project/agent
+  personal_workspace: Knowledge, Research, Academy, Decision Journal
+  ux: Command center plus conversation; full observability; multilevel interaction;
+    adaptive themes; advanced execution control
+  development: Vertical slices, risk-based tests, spec-driven, progressive dogfooding,
+    docs as code
+  projects: Single and multi-project
+  tools: Extensible MCP/browser/database/API/plugins
+  limits: No rotation or pooling; eight logical workers are not eight authorized sessions
+proposed:
+  stack: Python 3.12+, FastAPI, Pydantic, SQLAlchemy, Alembic, SQLite WAL, Typer/Rich,
+    Tailwind, uv/pnpm
+  provider_adapter: Codex App Server candidate, CLI candidate
+  ci: GitHub Actions if GitHub selected
+  tui: Textual after MVP
+  benchmark: 20 mock runs per reference workflow; targets subject to benchmark definition
+  release_versions: 0.1 alpha, 0.2 MVP, 0.3 beta
+  physical_schema: Exact columns, indexes, enums and migration strategy require review
+  protocol: Exact event names, payloads, endpoint paths and versioning require review
+  security: Concrete sandbox and credential backend require POC
+  license: Owner selection required
+unresolved:
+  provider_authorization: Multi-profile authorization and actual concurrency unverified
+  source_reconciliation: Full original text of intermediate specifications unavailable
+    in current context
+  hardware: Reference hardware and throughput unknown

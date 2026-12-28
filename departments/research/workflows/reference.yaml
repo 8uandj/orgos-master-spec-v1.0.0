@@ -1,0 +1,20 @@
+id: research-reference
+status: proposed
+nodes:
+- id: plan
+  depends_on: []
+- id: approval
+  depends_on:
+  - plan
+- id: sources
+  depends_on:
+  - approval
+- id: evidence
+  depends_on:
+  - sources
+- id: review
+  depends_on:
+  - evidence
+- id: report
+  depends_on:
+  - review

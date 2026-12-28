@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "plan-proposal",
+  "$comment": "Proposed minimal shape only; not an accepted runtime contract",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "nodes": {
+      "type": "array",
+      "items": {}
+    }
+  },
+  "required": [
+    "id",
+    "nodes"
+  ]
+}

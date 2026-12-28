@@ -1,0 +1,13 @@
+# Invariants
+- Model plans and tool requests are proposals, not authority.
+- Lower policy scope cannot broaden higher permissions; sensitive actions require applicable approval even L3.
+- Approval binds exact action and parameters; stale approval rejected.
+- DAG acyclic; dependencies satisfied before dispatch; bounded revision.
+- No lease double allocation; reconcile process before reclaim.
+- Persist state and outbox atomically; idempotent delivery.
+- No completion before required artifacts and review are accepted.
+- Unknown external effects block automatic retry.
+- No credentials in prompts, artifacts, logs or memory.
+- No quota pooling, automatic account rotation or limit evasion.
+- Domain independent of infrastructure; clients do not duplicate business rules.
+- Shared workspace explicit; worktree alone is not isolation.
