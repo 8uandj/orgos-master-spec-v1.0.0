@@ -1,0 +1,110 @@
+schema_version: 1
+task: CON-001
+status: candidate_gaps_pending_owner_review
+contracts:
+  - id: MC-001
+    priority: P0
+    area: source_reconciliation
+    current_evidence: docs/source-gaps.md records missing original drafts and summarized PRD/SAD.
+    missing: Source-to-consolidated-section mapping, disposition of every source requirement, and authority/version record.
+    acceptance_evidence: Owner-reviewed reconciliation table with source references and explicit omissions or unresolved items.
+  - id: MC-002
+    priority: P0
+    area: task_lifecycle
+    current_evidence: docs/contracts/task-state-machine.md lists candidate states only.
+    missing: State definitions, allowed transitions, actor/guard, terminality, retry/reopen behavior, cancellation, pause/resume, dependency/resource/approval waiting semantics, concurrency/version checks.
+    acceptance_evidence: Reviewed transition matrix with invalid-transition behavior and lifecycle examples.
+  - id: MC-003
+    priority: P0
+    area: attempt_execution_review_lifecycle
+    current_evidence: DMD-001 separates task, attempt, execution and review; execution-state-machine note says terminal retry and recovery unresolved.
+    missing: State machines and relationship/cardinality among task, attempt, execution, review, session and checkpoint; result acceptance; retry eligibility; timeout/interruption; crash reconciliation.
+    acceptance_evidence: Reviewed lifecycle and recovery contract covering ordinary, retry, crash, unknown-side-effect and terminal cases.
+  - id: MC-004
+    priority: P0
+    area: approvals_and_permissions
+    current_evidence: Invariants require exact action/parameter binding and reject stale approval; approval-protocol note defers expiry, replay and policy-revision semantics.
+    missing: Request/decision/expiry/revocation states, approver identity and authority, canonical parameter representation, binding to policy revision and target, replay protection, denial/timeout behavior, audit record, scoped permission model and precedence.
+    acceptance_evidence: Reviewed authorization and approval protocol with positive and negative examples, including stale and replayed approvals.
+  - id: MC-005
+    priority: P0
+    area: lease_scheduler_and_recovery
+    current_evidence: Invariants require no double allocation and process reconciliation before lease reclaim.
+    missing: Lease acquisition/renewal/expiry/release states, fencing/version token, crash/daemon restart behavior, ownership, capacity accounting, fairness/priority, and reconciliation failure handling.
+    acceptance_evidence: Reviewed scheduler/recovery contract and failure scenarios demonstrating the stated invariants.
+  - id: MC-006
+    priority: P0
+    area: api_cli_and_sse
+    current_evidence: REST + SSE accepted; api-conventions and UXS-001 defer exact routes and payloads.
+    missing: Endpoint and command inventory, request/response schemas, error model, auth boundary, pagination/filtering, idempotency, versioning, SSE event envelope/order/reconnect/replay behavior, CLI JSON and exit codes, parity rules.
+    acceptance_evidence: Reviewed OpenAPI-equivalent API contract, SSE event catalog, and CLI command/output contract.
+  - id: MC-007
+    priority: P0
+    area: provider_adapter
+    current_evidence: ARP-001 names candidate ports but says signatures are pending; provider-interface note is incomplete.
+    missing: Capability model, start/input/result types, event ordering and delivery, approval handoff, interrupt/cancel/resume semantics, health/close, error taxonomy, idempotency, unknown side-effect behavior and authorization boundary.
+    acceptance_evidence: Reviewed provider contract exercised by mock tests; live access remains separately authorized and isolated.
+  - id: MC-008
+    priority: P0
+    area: task_plan_workflow_and_artifact
+    current_evidence: Plan/workflow/task/artifact JSON schemas are minimal; DAG and cross-record rules deferred to application validation.
+    missing: Node and dependency schema, cycle and reference validation, output/acceptance schemas, role assignment, revisions, artifact provenance/version/content reference, review disposition, failure/skip/cancel semantics and bounded plan revision.
+    acceptance_evidence: Reviewed schemas and examples with invalid cases and cross-record invariants.
+  - id: MC-009
+    priority: P1
+    area: event_and_outbox
+    current_evidence: SAD-001 asserts transactional outbox, at-least-once delivery and idempotent consumers; event schema is a minimal proposal.
+    missing: Canonical event catalog, aggregate/version ordering, transaction ownership, dedupe key, retry/dead-letter behavior, retention, consumer replay and schema evolution.
+    acceptance_evidence: Reviewed event envelope and delivery semantics with duplicate, reorder, crash and replay cases.
+  - id: MC-010
+    priority: P1
+    area: domain_schema_and_migrations
+    current_evidence: DMD-001 gives a logical entity catalog and explicitly defers physical schema.
+    missing: Relationship/cardinality model, ownership, constraints, uniqueness, deletion/retention, migration/version policy, backup consistency and rollback behavior.
+    acceptance_evidence: Owner-reviewed logical/physical model and migration/restore contract before schema implementation.
+  - id: MC-011
+    priority: P1
+    area: department_manifest_and_roles
+    current_evidence: Five minimal manifests and five charters; role examples are non-binding.
+    missing: Schema for role skills, permissions, scope, lead/acting lead, dynamic role lifecycle, department policy, validation, version compatibility and import errors.
+    acceptance_evidence: Accepted manifest/role schema and validation rules applied to all five department packages.
+  - id: MC-012
+    priority: P1
+    area: memory_knowledge_lifecycle
+    current_evidence: MKA-001 names types/scopes and lifecycle verbs; memory schema only requires id/scope/content.
+    missing: Entry state transitions, provenance/evidence fields, confidence/uncertainty, validation authority, shared promotion/rejection, supersession/conflict, retention, deletion/export and ACL/index invalidation.
+    acceptance_evidence: Reviewed lifecycle and access contract with scope, promotion, stale data and deletion examples.
+  - id: MC-013
+    priority: P1
+    area: workspace_and_tool_isolation
+    current_evidence: Isolated default/shared supported is accepted; threat model calls for OS/provider sandbox but says implementation is unverified.
+    missing: Isolation boundary, shared-workspace opt-in and authorization, filesystem/tool capabilities, path/network/process controls, secret handling, audit evidence and threat-specific tests.
+    acceptance_evidence: Owner-reviewed boundary contract and evidence from authorized isolated feasibility tests before live execution.
+  - id: MC-014
+    priority: P1
+    area: department_reference_workflows
+    current_evidence: Engineering and Research YAML files list DAG nodes but status is proposed.
+    missing: Inputs, node types, role mapping, artifacts, review criteria, failure behavior, policy requirements, workflow versioning and outcome measures.
+    acceptance_evidence: Accepted workflow contracts and reproducible mock-run evidence for each reference workflow.
+  - id: MC-015
+    priority: P1
+    area: requirements_traceability_and_backlog
+    current_evidence: Requirements registry implementation/test fields are null; all task files use generic acceptance criteria.
+    missing: Source-backed requirement inventory, requirement-to-task-to-test links, task-specific deliverables, measurable acceptance and evidence location.
+    acceptance_evidence: Reviewed traceability matrix with no unexplained orphan requirements/tasks/tests and task-specific acceptance criteria.
+  - id: MC-016
+    priority: P2
+    area: ux_localization_and_accessibility
+    current_evidence: UXS-001 names Vietnamese/English elsewhere in PRD and high-level interface targets.
+    missing: MVP command/task flows, accessibility requirements, localization behavior, dashboard customization bounds, observability definitions and error/intervention behavior.
+    acceptance_evidence: Owner-approved MVP UX flows and observable usability/accessibility checks.
+  - id: MC-017
+    priority: P2
+    area: benchmark_and_release_gates
+    current_evidence: PRD-001 proposes benchmark numbers; IMP-001 gives release gates; ADR release stages are accepted.
+    missing: Phase-to-release mapping, workload/dataset, hardware, sample size, metric definitions, confidence/aggregation, test environment and evidence threshold.
+    acceptance_evidence: Reviewed benchmark protocol and release gate matrix with actual evidence recorded per gate.
+notes:
+  - These are audit-identified contract gaps, not proposed accepted decisions.
+  - Ordering and priority are recommendations for review; source recovery and owner approval may change them.
+  - No live credentials or provider access are required to close source, schema, mock, or contract-review gaps.

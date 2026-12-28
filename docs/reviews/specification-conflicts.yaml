@@ -1,0 +1,70 @@
+schema_version: 1
+task: CON-001
+status: audit_findings_pending_human_owner_review
+evidence_labels:
+  verified: Directly supported by files or validation output.
+  assumption: Audit interpretation only; not an accepted decision.
+  unresolved: Requires source recovery, contract review, or owner decision.
+  missing_source: Authoritative document is absent from this package.
+conflicts:
+  - id: CONFLICT-001
+    priority: P0
+    status: unresolved
+    topic: source_authority_and_completeness
+    verified:
+      - docs/source-gaps.md says five intermediate originals are unavailable and PRD/SAD are summarized.
+      - docs/index.md establishes owner-approved decisions, accepted ADRs, canonical specifications, reviewed contracts, task contracts, and tests as the authority chain.
+    missing_source:
+      - Full original DMD, ARP, DAS, MKA, and UXS drafts.
+      - Full original PRD and SAD drafts or evidence that current summaries are complete.
+    conflict: Current consolidated text cannot be certified as a lossless or canonical specification while the original source text is absent.
+    owner_action: Provide originals or explicitly accept a documented source-reconciliation limitation and identify the authoritative version.
+    implementation_effect: Blocks source-complete requirement restoration and dependent bootstrap approval.
+  - id: CONFLICT-002
+    priority: P0
+    status: unresolved_status_mismatch
+    topic: manifest_and_reference_workflow_acceptance
+    verified:
+      - docs/adr/decisions.yaml records five manifests and Engineering and Research operational references.
+      - All five department manifests are marked proposed_template.
+      - Both workflow files are marked proposed.
+    conflict: The artifact statuses do not demonstrate the accepted operational/reference status stated by the ADR.
+    assumption: The ADR describes an intended accepted package capability while these files are candidate representations; this interpretation is not confirmed.
+    owner_action: Confirm whether the manifests/workflows are accepted artifacts, and define required validation and status vocabulary.
+    implementation_effect: Department import and reference workflow implementation acceptance cannot be asserted.
+  - id: CONFLICT-003
+    priority: P1
+    status: unresolved_mapping
+    topic: release_sequence_and_roadmap_phases
+    verified:
+      - Accepted decisions list Alpha, Operational MVP, Beta, Advanced.
+      - IMP-001 uses phases 0 through 8 and associates Alpha with phase 2, MVP validation with phase 6, Beta with phase 7, and advanced capabilities with phase 8.
+    conflict: No explicit mapping defines whether phase 6 is the Operational MVP release or a later validation gate, or the exit criteria for the accepted release sequence.
+    owner_action: Approve a phase-to-release mapping and measurable release gates.
+    implementation_effect: Release planning and milestone completion claims remain ambiguous.
+  - id: CONFLICT-004
+    priority: P1
+    status: unresolved_ordering
+    topic: feasibility_task_dependency
+    verified:
+      - IMP-001 places Linux/provider feasibility in phase 0.
+      - POC-001 is titled Mock and Linux/provider feasibility but depends on BOOT-001.
+      - BOOT-001 depends on CON-001.
+    conflict: The backlog dependency requires bootstrap before POC feasibility, while the roadmap places feasibility in phase 0; whether this is intentional or only mock feasibility is unstated.
+    owner_action: Clarify scope and ordering of mock feasibility, Linux feasibility, and any provider feasibility that does not use credentials.
+    implementation_effect: POC-001 scheduling and phase-0 exit evidence are unclear.
+  - id: CONFLICT-005
+    priority: P1
+    status: unresolved_scope
+    topic: logical_workers_and_authorized_sessions
+    verified:
+      - PRD-001 names eight logical workers.
+      - IMP-001 has a release gate for eight simulated workers and an authorized live adapter.
+      - Accepted limits explicitly state eight logical workers are not eight authorized sessions.
+      - Provider authorization and actual concurrency are listed unresolved.
+    conflict: No release contract defines the distinction between simulated capacity, logical worker count, provider concurrency and authorized sessions.
+    owner_action: Define benchmark and release-gate terminology without implying quota pooling, rotation, or provider authorization.
+    implementation_effect: Concurrency claims cannot be validated or safely translated into capacity behavior.
+notes:
+  - No item above changes or supersedes an accepted decision.
+  - Contract incompleteness is catalogued in missing-contracts.yaml and is not treated as an accepted decision conflict unless explicitly listed here.
